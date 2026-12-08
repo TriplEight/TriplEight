@@ -14,6 +14,7 @@ Staff / Principal **Platform, SRE, DevSecOps & AI Infrastructure Engineer** base
 ### Work With
 
 - **Cloud & Containers**
+
   ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
   ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
   ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
@@ -25,6 +26,7 @@ Staff / Principal **Platform, SRE, DevSecOps & AI Infrastructure Engineer** base
   ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 
 - **DevOps, IaC & Observability**
+
   ![DevOps](https://img.shields.io/badge/DevOps-0A66C2?style=flat-square&logo=dev.to&logoColor=white)
   ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
   ![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black)
@@ -42,6 +44,7 @@ Staff / Principal **Platform, SRE, DevSecOps & AI Infrastructure Engineer** base
   ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 - **AI Infrastructure & Security**
+
   ![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black)
   ![AppArmor](https://img.shields.io/badge/AppArmor-181717?style=flat-square&logo=linux&logoColor=white)
   ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
@@ -50,6 +53,7 @@ Staff / Principal **Platform, SRE, DevSecOps & AI Infrastructure Engineer** base
   ![MCP](https://img.shields.io/badge/MCP-181717?style=flat-square&logoColor=white)
 
 - **Backend & Systems**
+
   ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
   ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
   ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -58,6 +62,7 @@ Staff / Principal **Platform, SRE, DevSecOps & AI Infrastructure Engineer** base
   ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 
 - **Frontend**
+
   ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
   ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
   ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -66,6 +71,7 @@ Staff / Principal **Platform, SRE, DevSecOps & AI Infrastructure Engineer** base
   ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 - **Data, Streaming & ML**
+
   ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
   ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
   ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
@@ -75,20 +81,12 @@ Staff / Principal **Platform, SRE, DevSecOps & AI Infrastructure Engineer** base
   ![Conda](https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 
 - **Hardware, IoT & Platforms**
+
   ![Home Assistant](https://img.shields.io/badge/Home_Assistant-41BDF5?style=flat-square&logo=homeassistant&logoColor=white)
   ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
   ![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
   ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
   ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-
----
-
-### GitHub Stats
-
-<p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=TriplEight&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TriplEight&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages" />
-</p>
 
 ---
 
