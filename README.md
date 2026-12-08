@@ -86,8 +86,8 @@ Staff / Principal **Platform, SRE, DevSecOps & AI Infrastructure Engineer** base
 ### GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=TriplEight&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TriplEight&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=TriplEight&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TriplEight&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 ---
